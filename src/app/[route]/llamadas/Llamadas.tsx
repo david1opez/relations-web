@@ -439,8 +439,8 @@ export default function Llamadas() {
               </h3>
               <div className={styles.callDetailsContentContainer}>
                 {!loading ? (
-                  callDetails?.ociAnalysis?.relevantAspects.map((aspect, i) => (
-                    <div key={i} className={styles.aspectContainer}>
+                  callDetails?.ociAnalysis?.relevantAspects.map((aspect) => (
+                    <div key={`${aspect.text}-${aspect.confidence}`} className={styles.aspectContainer}>
                       <p className={styles.aspectText}>{aspect.text}</p>
                       <p
                         className={styles.aspectSentiment}
