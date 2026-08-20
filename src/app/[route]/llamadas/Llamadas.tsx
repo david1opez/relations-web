@@ -120,6 +120,7 @@ export default function Llamadas() {
                   </div>
                   <div className={styles.callActions}>
                     <button
+                      type="button"
                       className={styles.deleteButton}
                       onClick={() => handleDeleteAssigned(call.callID)}
                     >
