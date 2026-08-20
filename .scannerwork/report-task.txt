@@ -1,0 +1,6 @@
+projectKey=default_project_default_app
+serverUrl=http://localhost:9000
+serverVersion=26.8.0.126808
+dashboardUrl=http://localhost:9000/dashboard?id=default_project_default_app
+ceTaskId=4bc23004-74e3-4bd4-a134-ba151b3476cb
+ceTaskUrl=http://localhost:9000/api/ce/task?id=4bc23004-74e3-4bd4-a134-ba151b3476cb
