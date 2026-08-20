@@ -17,6 +17,12 @@ import { calcDuration, parseDate } from "@/utils/dateUtils";
 import { Call, CallDetails } from "@/types/CallItemTypes";
 import { fetchCalls } from '@/services/callsService';
 
+const getSentimentColor = (sentiment: string): string => {
+  if (sentiment === "Negative") return "var(--red)";
+  if (sentiment === "Positive") return "var(--green)";
+  return "var(--gray)";
+};
+
 export default function Llamadas() {
   const [loading, setLoading] = useState<boolean>(true);
   const [selectedCall, setSelectedCall] = useState<Call | null>(null);
@@ -128,14 +134,12 @@ export default function Llamadas() {
                   </div>
                   <div className={styles.callActions}>
                     <button
-                      type="button"
                       className={styles.deleteButton}
                       onClick={() => handleDeleteAssigned(call.callID)}
                     >
                       Eliminar
                     </button>
                     <button
-                      type="button"
                       className={styles.acceptButton}
                       onClick={() => handleViewDetails(call.callID)}
                     >
@@ -447,36 +451,28 @@ export default function Llamadas() {
               </h3>
               <div className={styles.callDetailsContentContainer}>
                 {!loading ? (
-                  callDetails?.ociAnalysis?.relevantAspects.map((aspect, i) => (
-                    <div key={i} className={styles.aspectContainer}>
-                      <p className={styles.aspectText}>{aspect.text}</p>
-                      <p
-                        className={styles.aspectSentiment}
-                        style={{
-                          border: `1px solid ${
-                            aspect.sentiment === "Negative"
-                              ? "var(--red)"
-                              : aspect.sentiment === "Positive"
-                              ? "var(--green)"
-                              : "var(--gray)"
-                          }`,
-                          color:
-                            aspect.sentiment === "Negative"
-                              ? "var(--red)"
-                              : aspect.sentiment === "Positive"
-                              ? "var(--green)"
-                              : "var(--gray)",
-                        }}
-                      >
-                        {aspect.sentiment}
-                        <span style={{ marginLeft: "0.3rem" }}>
-                          {aspect.confidence
-                            ? ` (${Math.round(aspect.confidence * 100)}%)`
-                            : ""}
-                        </span>
-                      </p>
-                    </div>
-                  ))
+                  callDetails?.ociAnalysis?.relevantAspects.map((aspect, i) => {
+                    const sentimentColor = getSentimentColor(aspect.sentiment);
+                    return (
+                      <div key={i} className={styles.aspectContainer}>
+                        <p className={styles.aspectText}>{aspect.text}</p>
+                        <p
+                          className={styles.aspectSentiment}
+                          style={{
+                            border: `1px solid ${sentimentColor}`,
+                            color: sentimentColor,
+                          }}
+                        >
+                          {aspect.sentiment}
+                          <span style={{ marginLeft: "0.3rem" }}>
+                            {aspect.confidence
+                              ? ` (${Math.round(aspect.confidence * 100)}%)`
+                              : ""}
+                          </span>
+                        </p>
+                      </div>
+                    );
+                  })
                 ) : (
                   <ActivityIndicator color="var(--blue)" />
                 )}
