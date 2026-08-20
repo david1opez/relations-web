@@ -49,14 +49,6 @@ export default function Llamadas() {
     setLoading(false);
   };
 
-  // Aceptar llamada asignada → la mueve a "Tus llamadas"
-  const handleAcceptAssigned = (id: string) => {
-    const call = assignedLlamadas.find((c) => c.callID === id);
-    if (!call) return;
-    setTusLlamadas((prev) => [...prev, call]);
-    setAssignedLlamadas((prev) => prev.filter((c) => c.callID !== id));
-  };
-
   // Eliminar llamada asignada
   const handleDeleteAssigned = (id: string) => {
     setAssignedLlamadas((prev) => prev.filter((c) => c.callID !== id));
