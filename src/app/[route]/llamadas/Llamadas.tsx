@@ -439,36 +439,33 @@ export default function Llamadas() {
               </h3>
               <div className={styles.callDetailsContentContainer}>
                 {!loading ? (
-                  callDetails?.ociAnalysis?.relevantAspects.map((aspect) => (
-                    <div key={`${aspect.text}-${aspect.confidence}`} className={styles.aspectContainer}>
-                      <p className={styles.aspectText}>{aspect.text}</p>
-                      <p
-                        className={styles.aspectSentiment}
-                        style={{
-                          border: `1px solid ${
-                            aspect.sentiment === "Negative"
-                              ? "var(--red)"
-                              : aspect.sentiment === "Positive"
-                              ? "var(--green)"
-                              : "var(--gray)"
-                          }`,
-                          color:
-                            aspect.sentiment === "Negative"
-                              ? "var(--red)"
-                              : aspect.sentiment === "Positive"
-                              ? "var(--green)"
-                              : "var(--gray)",
-                        }}
-                      >
-                        {aspect.sentiment}
-                        <span style={{ marginLeft: "0.3rem" }}>
-                          {aspect.confidence
-                            ? ` (${Math.round(aspect.confidence * 100)}%)`
-                            : ""}
-                        </span>
-                      </p>
-                    </div>
-                  ))
+                  callDetails?.ociAnalysis?.relevantAspects.map((aspect) => {
+                    const aspectColor =
+                      aspect.sentiment === "Negative"
+                        ? "var(--red)"
+                        : aspect.sentiment === "Positive"
+                        ? "var(--green)"
+                        : "var(--gray)";
+                    return (
+                      <div key={`${aspect.text}-${aspect.confidence}`} className={styles.aspectContainer}>
+                        <p className={styles.aspectText}>{aspect.text}</p>
+                        <p
+                          className={styles.aspectSentiment}
+                          style={{
+                            border: `1px solid ${aspectColor}`,
+                            color: aspectColor,
+                          }}
+                        >
+                          {aspect.sentiment}
+                          <span style={{ marginLeft: "0.3rem" }}>
+                            {aspect.confidence
+                              ? ` (${Math.round(aspect.confidence * 100)}%)`
+                              : ""}
+                          </span>
+                        </p>
+                      </div>
+                    );
+                  })
                 ) : (
                   <ActivityIndicator color="var(--blue)" />
                 )}
