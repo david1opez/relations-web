@@ -319,10 +319,10 @@ const KeywordsSection = ({
     </h3>
     <div className={styles.callDetailsContentContainer}>
       {!loading ? (
-        callDetails?.ociAnalysis?.relevantAspects.map((aspect, i) => {
+        callDetails?.ociAnalysis?.relevantAspects.map((aspect) => {
           const color = getSentimentColor(aspect.sentiment);
           return (
-            <div key={i} className={styles.aspectContainer}>
+            <div key={aspect.text} className={styles.aspectContainer}>
               <p className={styles.aspectText}>{aspect.text}</p>
               <p
                 className={styles.aspectSentiment}
