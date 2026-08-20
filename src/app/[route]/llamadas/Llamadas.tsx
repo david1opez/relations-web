@@ -127,6 +127,7 @@ export default function Llamadas() {
                       Eliminar
                     </button>
                     <button
+                      type="button"
                       className={styles.acceptButton}
                       onClick={() => handleViewDetails(call.callID)}
                     >
