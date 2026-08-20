@@ -1,0 +1,6 @@
+projectKey=default_project_default_app
+serverUrl=https://9000-ivllq0g9pvjx74s4kqdnn.e2b.app
+serverVersion=26.8.0.126808
+dashboardUrl=https://9000-ivllq0g9pvjx74s4kqdnn.e2b.app/dashboard?id=default_project_default_app
+ceTaskId=78a28196-720f-4af5-879b-79ee9c74cac6
+ceTaskUrl=https://9000-ivllq0g9pvjx74s4kqdnn.e2b.app/api/ce/task?id=78a28196-720f-4af5-879b-79ee9c74cac6
