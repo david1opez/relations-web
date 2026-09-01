@@ -31,12 +31,11 @@ export default function Home() {
 
       <h1
         className={styles.title}
-        style={{ fontSize: "clamp(4.5rem, 6vw, 6.75rem)", lineHeight: 0.95, marginTop: "-2.5rem" }}
+        style={{ fontSize: "clamp(3.75rem, 5.2vw, 5.5rem)", lineHeight: 1, marginTop: "-2.5rem" }}
       >
-        Convierte tus{" "}
-        <span style={{ whiteSpace: "nowrap" }}>
-          llamadas en <span style={{ color: "#38BDF8" }}>insights</span>
-        </span>
+        Convierte tus
+        <br />
+        llamadas en <span style={{ color: "#38BDF8" }}>insights</span>
       </h1>
 
       <p className={styles.description}>
