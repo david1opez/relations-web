@@ -29,8 +29,12 @@ export default function Home() {
 
       <Navbar/>
 
-      <h1 className={styles.title}>
-        Convierte tus llamadas en insights
+      <h1
+        className={styles.title}
+        style={{ marginTop: 0, maxWidth: "12ch" }}
+      >
+        Convierte tus <br />
+        llamadas en <span style={{ color: "#38BDF8" }}>insights</span>
       </h1>
 
       <p className={styles.description}>
