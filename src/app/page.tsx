@@ -29,10 +29,13 @@ export default function Home() {
 
       <Navbar/>
 
-      <h1 className={styles.title}>
+      <h1
+        className={styles.title}
+        style={{ fontSize: "clamp(4.5rem, 6vw, 6.75rem)", lineHeight: 0.95, marginTop: "-2.5rem" }}
+      >
         Convierte tus{" "}
         <span style={{ whiteSpace: "nowrap" }}>
-          llamadas en <span style={{ color: "var(--blue)" }}>insights</span>
+          llamadas en <span style={{ color: "#38BDF8" }}>insights</span>
         </span>
       </h1>
 

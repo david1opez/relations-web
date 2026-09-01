@@ -31,9 +31,9 @@
 }
 
 .title {
-    margin-top: 3.5rem;
-    font-size: 4.2rem;
-    line-height: 1;
+    margin-top: 0;
+    font-size: 5.2rem;
+    line-height: 0.95;
     font-family: 'LayGrotesk-Semibold', sans-serif;
     max-width: 52vw;
     text-align: center;
@@ -41,7 +41,7 @@
 }
 
 .title span {
-    color: var(--blue);
+    color: #39c8ff;
 }
 
 .description {

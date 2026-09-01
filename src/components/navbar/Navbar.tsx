@@ -38,6 +38,7 @@ export default function Navbar() {
                 className={styles.logo}
                 width={100}
                 height={100}
+                priority
             />
 
             <button
