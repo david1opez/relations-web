@@ -37,7 +37,10 @@ export default function Home() {
         llamadas en <span style={{ color: "#38BDF8" }}>insights</span>
       </h1>
 
-      <p className={styles.description}>
+      <p
+        className={styles.description}
+        style={{ fontSize: "0.95rem", color: "rgba(255, 255, 255, 0.72)", maxWidth: "44ch" }}
+      >
         Con nuestro motor impulsado por IA extrae automáticamente los 
         requisitos de tus proyectos y analiza problemas técnicos de
         tu equipo

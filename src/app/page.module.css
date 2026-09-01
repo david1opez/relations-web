@@ -46,9 +46,11 @@
 
 .description {
     font-weight: 200;
-    max-width: 35vw;
+    max-width: 42vw;
     text-align: center;
-    font-size: 0.8rem;
+    font-size: 0.95rem;
+    line-height: 1.45;
+    color: rgba(255, 255, 255, 0.72);
     margin-bottom: 3rem;
 }
 
