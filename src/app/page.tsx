@@ -30,7 +30,10 @@ export default function Home() {
       <Navbar/>
 
       <h1 className={styles.title}>
-        Convierte tus llamadas en insights
+        Convierte tus{" "}
+        <span style={{ whiteSpace: "nowrap" }}>
+          llamadas en <span style={{ color: "var(--blue)" }}>insights</span>
+        </span>
       </h1>
 
       <p className={styles.description}>

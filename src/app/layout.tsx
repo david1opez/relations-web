@@ -32,6 +32,15 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="es" className={`${poppins.variable} ${layGroteskMedium.variable} ${layGroteskSemibold.variable}`}>
       <body>
+        <style>{`
+          h1 span {
+            color: #38BDF8;
+          }
+
+          h1 {
+            max-width: 15ch;
+          }
+        `}</style>
         <Suspense fallback={<div>Cargando...</div>}>
           {children}
         </Suspense>
