@@ -32,13 +32,13 @@
 }
 
 .title {
-    margin-top: 1.5rem;
-    font-size: 4.9rem;
+    margin-top: 2.2rem;
+    font-size: 4.45rem;
     line-height: 1;
     font-family: 'LayGrotesk-Semibold', sans-serif;
-    max-width: 44vw;
+    max-width: 52vw;
     text-align: center;
-    margin-bottom: 1.2rem;
+    margin-bottom: 0.7rem;
 }
 
 .title span {
@@ -47,7 +47,7 @@
 
 .description {
     font-weight: 200;
-    max-width: 46vw;
+    max-width: 52vw;
     text-align: center;
     font-size: 1.2rem;
     line-height: 1.45;

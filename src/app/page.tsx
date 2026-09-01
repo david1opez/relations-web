@@ -31,7 +31,7 @@ export default function Home() {
 
       <h1
         className={styles.title}
-        style={{ marginTop: "2.5rem", maxWidth: "12ch", transform: "scale(1.12)", transformOrigin: "center top" }}
+        style={{ marginTop: "3rem", maxWidth: "14ch" }}
       >
         Convierte tus <br />
         llamadas en <span style={{ color: "#38BDF8" }}>insights</span>
@@ -39,7 +39,7 @@ export default function Home() {
 
       <p
         className={styles.description}
-        style={{ fontSize: "1.15rem", color: "rgba(255, 255, 255, 0.88)", maxWidth: "44ch", marginTop: "1.5rem", transform: "scale(1.06)", transformOrigin: "center top" }}
+        style={{ fontSize: "1.15rem", color: "rgba(255, 255, 255, 0.88)", maxWidth: "52ch", marginTop: "0.75rem" }}
       >
         Con nuestro motor impulsado por IA extrae automáticamente los 
         requisitos de tus proyectos y analiza problemas técnicos de
