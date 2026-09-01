@@ -82,15 +82,18 @@
     display: flex;
     justify-content: center;
     gap: 2rem;
-    transform: scale(1.12);
+    transform: scale(1.22);
     transform-origin: top center;
 }
 
 .rightCard, .leftCard {
-    background-color: var(--black);
+    background-color: rgba(0, 0, 0, 0.88);
+    border: 1px solid rgba(67, 190, 255, 0.45);
+    box-shadow: 0 0 0 1px rgba(67, 190, 255, 0.08), 0 0 18px rgba(67, 190, 255, 0.12);
     border-radius: 8px;
-    width: 250px;
-    padding: 2rem 1.7rem;
+    width: 270px;
+    min-height: 300px;
+    padding: 2.1rem 1.8rem;
     transition: all 0.3s ease-in-out;
 }
 

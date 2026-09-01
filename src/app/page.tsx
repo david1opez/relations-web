@@ -46,8 +46,14 @@ export default function Home() {
         tu equipo
       </p>
 
-      <div className={styles.cardsContainer} style={{ marginTop: "2.5rem", transform: "scale(1.12)", transformOrigin: "center top" }}>
-        <div className={styles.leftCard}>
+      <div className={styles.cardsContainer} style={{ marginTop: "2.5rem", transform: "scale(1.28)", transformOrigin: "center top" }}>
+        <div
+          className={styles.leftCard}
+          style={{
+            border: "1px solid rgba(56, 189, 248, 0.55)",
+            boxShadow: "0 0 0 1px rgba(56, 189, 248, 0.12), 0 0 24px rgba(56, 189, 248, 0.08)",
+          }}
+        >
           <Image
             alt=""
             src="./images/house.svg"
@@ -66,7 +72,13 @@ export default function Home() {
           </p>
         </div>
 
-        <div className={styles.rightCard}>
+        <div
+          className={styles.rightCard}
+          style={{
+            border: "1px solid rgba(56, 189, 248, 0.55)",
+            boxShadow: "0 0 0 1px rgba(56, 189, 248, 0.12), 0 0 24px rgba(56, 189, 248, 0.08)",
+          }}
+        >
           <Image
             alt=""
             src="./images/phone.svg"
